@@ -10,3 +10,7 @@ perl -ne 'print "$. $_" if m/[\x80-\xFF]/'  biblio.bib
 
 Use Jabref: Open the main bib file, then through tools load the aux file, 
 then parse and generate the bib entries behind that aux file.
+
+# How to use brew in arm processors (M1 chip) on Macs
+
+arch -x86_64 brew install bibtex2html
